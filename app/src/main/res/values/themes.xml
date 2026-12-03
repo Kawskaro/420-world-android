@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.World420" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#081B14</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <style name="Theme.World420.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#081B14</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.World420</item>
+    </style>
+</resources>

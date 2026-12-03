@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <group android:translateX="12.00" android:translateY="15.20" android:rotation="0">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M0,0 C2.31,-3.30 2.08,-9.24 0,-13.20 C-2.08,-9.24 -2.31,-3.30 0,0 Z"/>
+    </group>
+    <group android:translateX="12.00" android:translateY="15.20" android:rotation="32">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M0,0 C1.98,-2.81 1.78,-7.85 0,-11.22 C-1.78,-7.85 -1.98,-2.81 0,0 Z"/>
+    </group>
+    <group android:translateX="12.00" android:translateY="15.20" android:rotation="-32">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M0,0 C1.98,-2.81 1.78,-7.85 0,-11.22 C-1.78,-7.85 -1.98,-2.81 0,0 Z"/>
+    </group>
+    <group android:translateX="12.00" android:translateY="15.20" android:rotation="64">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M0,0 C1.65,-2.15 1.49,-6.01 0,-8.58 C-1.49,-6.01 -1.65,-2.15 0,0 Z"/>
+    </group>
+    <group android:translateX="12.00" android:translateY="15.20" android:rotation="-64">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M0,0 C1.65,-2.15 1.49,-6.01 0,-8.58 C-1.49,-6.01 -1.65,-2.15 0,0 Z"/>
+    </group>
+    <group android:translateX="12.00" android:translateY="15.20" android:rotation="100">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M0,0 C1.19,-1.32 1.07,-3.70 0,-5.28 C-1.07,-3.70 -1.19,-1.32 0,0 Z"/>
+    </group>
+    <group android:translateX="12.00" android:translateY="15.20" android:rotation="-100">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M0,0 C1.19,-1.32 1.07,-3.70 0,-5.28 C-1.07,-3.70 -1.19,-1.32 0,0 Z"/>
+    </group>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M11.64,14.54 h0.73 v5.28 h-0.73 Z"/>
+</vector>
