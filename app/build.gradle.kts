@@ -55,6 +55,18 @@ android {
     }
 }
 
+// Play rechaza paquetes sin firmar: falla con un mensaje claro en vez de generar un .aab inútil.
+tasks.matching { it.name == "bundleRelease" }.configureEach {
+    doFirst {
+        val missing = listOf("storeFile", "storePassword", "keyAlias", "keyPassword")
+            .filter { keystoreProps.getProperty(it).isNullOrBlank() }
+        if (missing.isNotEmpty()) throw GradleException(
+            "keystore.properties falta o está incompleto (faltan: ${missing.joinToString()}). " +
+                "El .aab saldría SIN FIRMAR y Play lo rechaza. Ver PLAY_STORE.md, paso 1."
+        )
+    }
+}
+
 dependencies {
     val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
     implementation(composeBom)
